@@ -1,0 +1,161 @@
+/* Reset some basics */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.app-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #4caf50;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+/* Wrap for history + summary */
+.wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Transactions list */
+.transections {
+  flex: 2;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  min-height: 200px;
+}
+
+.transections ul {
+  list-style: none;
+}
+
+.transections li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 5px;
+  border-bottom: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 5px;
+  transition: background 0.2s;
+}
+
+.transections li:hover {
+  background: #e3f2fd;
+}
+
+.transections p {
+  flex: 1;
+  text-align: center;
+}
+.R-btn{
+    padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #4caf50;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+/* filters */
+.select-filter{
+  text-align: center;
+  color: #4caf50;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+  width: 200px;
+}
+.graphs{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+/* Aside summary */
+.aside {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #e3f2fd;
+  text-align: center;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1) ;
+}
+
+.aside h1 {
+  font-size: 1.2rem;
+  padding: 10px 0;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+/* Form styling */
+.form {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form label {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.form input,
+.form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.form input:focus,
+.form select:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 5px rgba(76,175,80,0.3);
+}
+
+.form button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #4caf50;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.form button:hover {
+  background: #43a047;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .wrap {
+    flex-direction: column;
+  }
+}
